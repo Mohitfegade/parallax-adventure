@@ -14,7 +14,7 @@ A parallax scrolling website with 3D effects showcasing adventure sports.
 - Google Fonts
 
 ## Live Demo
-[View Site](add-link-after-deployment)
+[View Site](parallax-adventure-9anndzv3z-mohits-projects-5496be6d.vercel.app)
 
 ##Connect With Me
 
